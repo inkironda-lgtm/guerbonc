@@ -1,0 +1,20 @@
+/* Identidad: colores medidos del presupuesto y del logo. Poppins autoalojada (licencia OFL). */
+@font-face{font-family:Poppins;font-weight:300;font-style:normal;font-display:swap;src:url(../assets/fonts/poppins-300.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:400;font-style:normal;font-display:swap;src:url(../assets/fonts/poppins-400.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:700;font-style:normal;font-display:swap;src:url(../assets/fonts/poppins-700.woff2) format("woff2")}
+:root{
+  --red:#B30B00;        /* rojo del logo: texto, botones y acentos sobre fondo blanco */
+  --red-lite:#F0554B;   /* rojo para texto sobre el panel oscuro */
+  --graphite:#1F1F1F;   /* panel del slider */
+  --ink:#1F1F1F;
+  --beige:#F5F0E8;      /* contenedor detrás de cada trabajo */
+  --beige-dk:#EAE2D3;
+  --line:#E6E2DA;
+  --mt:#5c5c5c;
+  --font:Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --pad:clamp(20px,4.4vw,64px);
+  --gap:clamp(12px,1.4vw,20px);
+  --max:1280px;
+  --h:72px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
