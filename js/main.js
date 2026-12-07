@@ -72,16 +72,8 @@
   });
   fill("que-hacemos", add(el("div", "wrap"), title($("#que-hacemos"), S.services), el("p", "lede rv", S.services.intro), sv));
 
-  /* D. Trabajos: pieza sobre contenedor, con texto debajo */
-  var wk = el("div", "works");
-  window.WORKS.forEach(function (x) {
-    var f = x.href ? link("w rv", null, x.href) : el("div", "w rv");
-    var box = el("div", "w-box");
-    box.append(x.image ? img(x.image, x.alt) : el("div", "ph-box", "[AGREGAR IMAGEN DEL TRABAJO]"));
-    add(f, box, el("h3", "w-t", x.title), el("p", "w-x", x.text));
-    wk.append(f);
-  });
-  fill("trabajos", add(el("div", "wrap"), title($("#trabajos"), S.works), el("p", "lede rv", S.works.intro), wk));
+  /* D. Trabajos: carrusel 3D (js/carousel.js) */
+  fill("trabajos", add(el("div", "wrap"), title($("#trabajos"), S.works), el("p", "lede rv", S.works.intro), window.initCarousel(window.WORKS, S.works.cta)));
 
   /* E. Para qué sirve contratar una agencia */
   var wy = $("#para-que-sirve"), list = el("div", "why-list");

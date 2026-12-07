@@ -16,7 +16,7 @@ guerbon-web/
 │  ├─ slides.js       los 5 slides del inicio
 │  ├─ team.js         las 7 personas
 │  ├─ services.js     qué hacemos (servicios)
-│  ├─ works.js        los 4 trabajos destacados
+│  ├─ works.js        trabajos del carrusel 3D (cada línea es una tarjeta)
 │  ├─ why.js          argumentos de "¿Para qué sirve contratar una agencia?"
 │  └─ contact.js      WhatsApp, Instagram, email
 ├─ assets/
@@ -27,7 +27,7 @@ guerbon-web/
 │  ├─ works/          imágenes de trabajos (mosaico del slider y sección Trabajos)
 │  ├─ video/ · icons/ · fonts/
 ├─ css/               tokens.css (colores y tipografía) · main.css (diseño)
-└─ js/                main.js (arma la página) · slider.js · icons.js
+└─ js/                main.js (arma la página) · slider.js · carousel.js (carrusel de trabajos) · icons.js
 ```
 
 ## 3. Reemplazar textos
@@ -36,7 +36,7 @@ Abrí el archivo de `content/` que corresponda con cualquier editor de texto y c
 ## 4. Reemplazar imágenes y videos
 1. Copiá el archivo a la carpeta que corresponda (por ejemplo `assets/team/ana-perez.jpg`). Usá nombres en minúsculas, sin espacios ni tildes.
 2. Escribí esa ruta en el campo `photo` o `image` del archivo de `content/`. No hay que tocar ningún otro archivo.
-Medidas orientativas: fondos de slide 1600×640 px (JPG o WebP, menos de 400 KB); mosaico de trabajos 18 imágenes cuadradas de 600×600 px; trabajos destacados 1600×1200 px (4:3); retratos cuadrados de 600×600 px; servicios 800×600 px. Videos de slide: MP4 (H.264) de menos de 8 MB y sin audio.
+Medidas orientativas: fondos de slide 1600×640 px (JPG o WebP, menos de 400 KB); mosaico de trabajos 18 imágenes cuadradas de 600×600 px; trabajos del carrusel 1200×1500 px (vertical 4:5); retratos cuadrados de 600×600 px; servicios 800×600 px. Videos de slide: MP4 (H.264) de menos de 8 MB y sin audio.
 Las fotos actuales del mosaico y del equipo vienen del PDF de referencia y son de baja resolución (150 px y 107 px): conviene reemplazarlas por los originales.
 
 ## 5. Actualizar los 5 slides
